@@ -20,9 +20,17 @@ An end-to-end data analysis project aimed at visualizing personal spending habit
 
 ---
 
+
 ## 💡 Key Insights
 * **Seasonality:** Identified consistent spending spikes in Q4 across all years, attributed to Holiday Season/Subscription Renewals.
 * **Outlier Detection:** Used box plots to distinguish between "regular" expenses and "anomalous" large-ticket transactions.
 * **Financial Health:** Visualized the gap between Income and Expenditure, helping to define a more sustainable monthly budget.
 
 ---
+
+📂 Data Source
+Dataset: Personal Finance Data
+
+Source: https://www.kaggle.com/datasets/ramyapintchy/personal-finance-data
+
+License: MIT
