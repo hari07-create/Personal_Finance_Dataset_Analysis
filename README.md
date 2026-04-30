@@ -28,9 +28,7 @@ An end-to-end data analysis project aimed at visualizing personal spending habit
 
 ---
 
-📂 Data Source
-Dataset: Personal Finance Data
-
-Source: https://www.kaggle.com/datasets/ramyapintchy/personal-finance-data
-
-License: MIT
+## 📂 Data Source
+* **Dataset:** Personal Finance Data
+* **Source:** https://www.kaggle.com/datasets/ramyapintchy/personal-finance-data
+* **License:** MIT
